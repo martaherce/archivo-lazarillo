@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Análisis cuantitativo del texto íntegro del Lazarillo de Tormes.">
+  <title>El archivo del Lazarillo · Una lectura en cifras</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="archivo">
+    <header class="cabecera">
+      <p class="etiqueta">Archivo literario <span aria-hidden="true">·</span> 1554</p>
+      <h1>Lazarillo de Tormes</h1>
+      <p class="subtitulo">Una lectura en cifras</p>
+      <p class="introduccion">
+        ¿Cuántas palabras componen el Lazarillo de Tormes? ¿Qué expresiones aparecen
+        en sus páginas? Una exploración cuantitativa del texto íntegro de la obra.
+      </p>
+    </header>
+
+    <p id="estado" class="estado" role="status" aria-live="polite" aria-atomic="true">
+      Cargando y analizando el texto…
+    </p>
+
+    <div id="resultados" hidden>
+      <section class="seccion" aria-labelledby="titulo-analisis">
+        <div class="encabezado-seccion">
+          <p class="sobrelinea">01 <span aria-hidden="true">/</span> Análisis lingüístico</p>
+          <h2 id="titulo-analisis">La materia del relato</h2>
+        </div>
+
+        <div class="resumen">
+          <div class="dato-destacado">
+            <p class="dato-etiqueta">Palabras</p>
+            <p id="total-palabras" class="dato-valor">—</p>
+          </div>
+          <div class="dato-destacado">
+            <p class="dato-etiqueta">Vocales</p>
+            <p id="total-vocales" class="dato-valor">—</p>
+          </div>
+          <div class="dato-destacado">
+            <p class="dato-etiqueta">Consonantes</p>
+            <p id="total-consonantes" class="dato-valor">—</p>
+          </div>
+        </div>
+
+        <div class="tabla-contenedor">
+          <table>
+            <caption>Recuento de palabras y expresiones literales</caption>
+            <thead>
+              <tr>
+                <th scope="col">Medida</th>
+                <th scope="col">Criterio</th>
+                <th scope="col">Recuento</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Palabras</th>
+                <td>Secuencias de letras del alfabeto indicado</td>
+                <td id="tabla-palabras">—</td>
+              </tr>
+              <tr>
+                <th scope="row">Vocales</th>
+                <td>Vocales con y sin tilde, incluida ü</td>
+                <td id="tabla-vocales">—</td>
+              </tr>
+              <tr>
+                <th scope="row">Consonantes</th>
+                <td>Consonantes del alfabeto indicado</td>
+                <td id="tabla-consonantes">—</td>
+              </tr>
+              <tr>
+                <th scope="row">Lázaro</th>
+                <td>Palabra completa</td>
+                <td id="tabla-lazaro">—</td>
+              </tr>
+              <tr>
+                <th scope="row">ciego</th>
+                <td>Palabra completa</td>
+                <td id="tabla-ciego">—</td>
+              </tr>
+              <tr>
+                <th scope="row">clérigo</th>
+                <td>Palabra completa</td>
+                <td id="tabla-clerigo">—</td>
+              </tr>
+              <tr>
+                <th scope="row">arcipreste</th>
+                <td>Palabra completa</td>
+                <td id="tabla-arcipreste">—</td>
+              </tr>
+              <tr>
+                <th scope="row">mi mujer</th>
+                <td>Dos palabras completas; admite espacios o saltos de línea</td>
+                <td id="tabla-mi-mujer">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="seccion seccion-personajes" aria-labelledby="titulo-personajes">
+        <div class="encabezado-seccion">
+          <p class="sobrelinea">02 <span aria-hidden="true">/</span> Los personajes en cifras</p>
+          <h2 id="titulo-personajes">Cinco expresiones, una obra</h2>
+        </div>
+        <figure class="grafico">
+          <figcaption>Frecuencia de las expresiones literales en el texto</figcaption>
+          <ul id="barras" class="lista-barras" aria-label="Frecuencia de expresiones"></ul>
+        </figure>
+      </section>
+    </div>
+
+    <footer class="nota-final">
+      <p>
+        El análisis se realiza automáticamente sobre el texto completo. Los recuentos
+        de personajes corresponden a expresiones literales y no necesariamente a todas
+        las referencias narrativas.
+      </p>
+      <p class="referencia">Texto digital basado en la edición de Project Gutenberg.</p>
+    </footer>
+  </main>
+</body>
+</html>
